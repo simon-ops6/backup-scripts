@@ -1,0 +1,6 @@
+# backup-scripts (simon-ops6) local ignores
+*.tar.gz
+.env
+dist/
+.vscode/
+.env.*.local
